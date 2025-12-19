@@ -1,0 +1,31 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #cbd246; /* Light coral */
+  padding: 15px 30px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.navbar-title {
+  font-weight: bold;
+  font-size: 1.8rem;
+  color: #1d47ba; /* Dark red/brown for contrast */
+}
+
+.navbar-links a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #7a3205; /* Dark red */
+  font-size: 1.1rem;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.navbar-links a.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.navbar-links a:hover {
+  color: #b742a6; /* Darker red on hover */
+}

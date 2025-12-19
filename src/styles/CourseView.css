@@ -1,0 +1,149 @@
+/* =========================
+   COURSE VIEW PAGE
+========================= */
+.course-view {
+  padding: 60px 20px;
+  background-color: #f9fafc;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+/* =========================
+   COURSE GRID
+========================= */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================
+   COURSE CARD
+========================= */
+.course-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 25px 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   IMAGE
+========================= */
+.course-image {
+  margin-bottom: 18px;
+}
+
+.course-image img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+/* =========================
+   CONTENT
+========================= */
+.course-content h3 {
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.course-content .description {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   SEATS
+========================= */
+.seats {
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   FULL NOTE
+========================= */
+.full-note {
+  font-size: 0.9rem;
+  color: #c0392b;
+  margin-bottom: 12px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Enroll Button */
+.btn.enroll {
+  background-color: #ff7a00;
+  color: #ffffff;
+}
+
+.btn.enroll:hover {
+  background-color: #e66a00;
+  transform: translateY(-2px);
+}
+
+/* Waitlist Button */
+.btn.waitlist {
+  background-color: #ffffff;
+  color: #ff7a00;
+  border: 2px solid #ff7a00;
+}
+
+.btn.waitlist:hover {
+  background-color: #ff7a00;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 2rem;
+  }
+
+  .course-card {
+    padding: 20px;
+  }
+
+  .course-image img {
+    width: 70px;
+    height: 70px;
+  }
+}

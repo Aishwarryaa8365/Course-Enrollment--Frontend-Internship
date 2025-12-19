@@ -1,0 +1,89 @@
+/* Full Gradient Background */
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom right, lightblue);
+}
+
+/* White Card */
+.register-container {
+  width: 60%;
+  max-width: 650px;
+  background: #ffffff;
+  padding: 35px 40px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.register-title {
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.register-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* Form Layout */
+.register-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px 25px;
+}
+
+/* Label */
+.register-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+/* Input + Select Styling */
+.register-input,
+.register-select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.register-input:focus,
+.register-select:focus {
+  border-color: #37bbad;
+  box-shadow: 0 0 4px rgba(255, 123, 51, 0.4);
+}
+
+/* Submit Button */
+.register-btn {
+  grid-column: span 2;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background-color: #28a745;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.register-btn:hover {
+  background-color: #218838;
+}
+
+/* Small hint text */
+.hint-text {
+  font-size: 12px;
+  color: #999;
+}

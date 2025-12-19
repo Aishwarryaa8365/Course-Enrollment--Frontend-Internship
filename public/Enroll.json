@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "johndoe@example.com",
+    "password": "john1234",
+    "course_enrolled": "CS101",
+    "waitlisted_courses": ["CS102", "EE201"],
+    "phone": "555-123-4567",
+    "section": "A",
+    "department": "Computer Science"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "janesmith@example.com",
+    "password": "jane1234",
+    "course_enrolled": "EE202",
+    "waitlisted_courses": ["ME101", "CS101"],
+    "phone": "555-234-5678",
+    "section": "B",
+    "department": "Electrical Engineering"
+  },
+  {
+    "id": 3,
+    "name": "Alex Brown",
+    "email": "alexbrown@example.com",
+    "password": "alex1234",
+    "course_enrolled": "ME303",
+    "waitlisted_courses": ["EE202", "CS102"],
+    "phone": "555-345-6789",
+    "section": "C",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "id": 4,
+    "name": "Emily Clark",
+    "email": "emilyclark@example.com",
+    "password": "emily1234",
+    "course_enrolled": "CS102",
+    "waitlisted_courses": ["CS101", "ME101"],
+    "phone": "555-456-7890",
+    "section": "A",
+    "department": "Computer Science"
+  },
+  {
+    "id": 5,
+    "name": "Michael Lee",
+    "email": "michaellee@example.com",
+    "password": "mike1234",
+    "course_enrolled": "EE201",
+    "waitlisted_courses": ["CS101", "ME201"],
+    "phone": "555-567-8901",
+    "section": "B",
+    "department": "Electrical Engineering"
+  },
+  {
+    "id": 6,
+    "name": "Sophia Wang",
+    "email": "sophiawang@example.com",
+    "password": "sophia1234",
+    "course_enrolled": "ME102",
+    "waitlisted_courses": ["CS101", "EE202"],
+    "phone": "555-678-9012",
+    "section": "C",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "id": 7,
+    "name": "Daniel Kim",
+    "email": "danielkim@example.com",
+    "password": "daniel1234",
+    "course_enrolled": "CS201",
+    "waitlisted_courses": ["CS301", "EE201"],
+    "phone": "555-789-0123",
+    "section": "A",
+    "department": "Computer Science"
+  },
+  {
+    "id": 8,
+    "name": "Olivia Martinez",
+    "email": "oliviamartinez@example.com",
+    "password": "olivia1234",
+    "course_enrolled": "EE302",
+    "waitlisted_courses": ["ME303", "CS201"],
+    "phone": "555-890-1234",
+    "section": "B",
+    "department": "Electrical Engineering"
+  },
+  {
+    "id": 9,
+    "name": "Liam Johnson",
+    "email": "liamjohnson@example.com",
+    "password": "liam1234",
+    "course_enrolled": "ME201",
+    "waitlisted_courses": ["EE302", "CS102"],
+    "phone": "555-901-2345",
+    "section": "C",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "id": 10,
+    "name": "Emma Davis",
+    "email": "emmadavis@example.com",
+    "password": "emma1234",
+    "course_enrolled": "CS301",
+    "waitlisted_courses": ["CS201", "ME303"],
+    "phone": "555-012-3456",
+    "section": "A",
+    "department": "Computer Science"
+  }
+]
